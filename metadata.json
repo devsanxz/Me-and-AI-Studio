@@ -1,0 +1,5 @@
+{
+  "name": "Universal Color Config Generator",
+  "description": "A powerful tool for developers and power users to generate configuration files for various applications from a single color theme. Instantly create themes for your favorite terminal, code editor, and more.",
+  "requestFramePermissions": []
+}
